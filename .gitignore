@@ -1,0 +1,20 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.vscode/
+
+# Backend
+backend/venv/
+backend/__pycache__/
+backend/*.py[cod]
+backend/.env
+backend/models/
+backend/*.h5
+backend/*.pth
+backend/*.pt
+backend/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
